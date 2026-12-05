@@ -1,0 +1,61 @@
+oe 2: A Pigment of Your Imagination — Story Bible
+5 Dec 2026 · @Neil
+Overview
+Joe 2 is a colour-restoration platformer: a magician has drained the colour from the world in protest at games that put graphics ahead of story and mechanics, and Joe collects gems to bring it back. The characters know they are in a video game, and the series' humour comes from that.
+Joe 2 follows Joe 1 (Pokitto), whose script sets up the whole premise. The game exists on Pokitto, Raspberry Pi Pico (RP2040) and Nintendo 64.
+Material
+Status
+Joe 1 in-game script
+Canon (shipped)
+Joe 2 premise, Platdude as the wise man, R-G-Bees, J-O-E extra life
+Canon (author)
+Gameplay facts in this doc
+Canon (taken from the game's code)
+Draft script (intro, Platdude scene, ending)
+Draft, not canon
+Forum story about "Hue-Dini"
+Not canon (AI-generated)
+Joe 3 ideas
+Ideas only
+Joe 1: the origin
+Joe 1 establishes that the magician removed the world's colour himself, and turned himself black and white in the process. Summarised from the Pokitto game's script:
+1.  Grampa sends Joe into the caves to collect four talismans and take them to the wise man. He warns that being a developer takes hard work and patience.
+2.  Grampa mentions "the incident": the magician ran screaming from the caves, having "turned a funny colour". His magic hat is still down there.
+3.  Joe asks what a colour is. Grampa won't say.
+4.  The wise man is "an 8-bit", almost as old as the caves, and a mighty warrior who has never used his "continue".
+5.  The reveal: the magician blamed the developers for spending too much effort on colours and graphics instead of gameplay, so he used all his magic to remove the colours from the world. The "funny colour" was no colour at all.
+6.  Ending: Joe's magic items bring colour back to that one place, but not everywhere. Restoring the whole world needs a much longer quest: "a quest for colours?!"
+Running gags in Joe 1:
+• "Joe needs your help! If this was any other game, you'd have lost a life!"
+• The wise man explains the spectrum; Joe thinks he means the ZX Spectrum.
+• Joe insists his hair is white when it is green.
+• Item descriptions for real things, such as a Pokitto console and a cassette tape.
+Joe 2 premise
+Joe sets out on the quest for colours that Joe 1 promised, to restore colour to the whole world. The magician's motive is unchanged: he is tired of games that put graphics ahead of story and mechanics, and drained the colour to make the point.
+• Fourth-wall awareness. The characters know they are in a video game. They talk about developers, continues, lives and "the Player".
+• The intro is modelled on the intro to Lemmings 2: the characters break the fourth wall to talk about a player who helped them in the past, and ask for that help again.
+• Tone. Light, self-aware developer humour, in the same voice as Joe 1. Short lines that fit the in-game text box.
+• Theme. The game makes the magician's argument for him: it has to be fun while it is still grey. The colour is the reward, not the point.
+Characters
+Character
+Who they are
+Role in Joe 2
+Joe
+A fuzzy green ball in a top hat; the hat lets him see and restore colour
+Player character
+Grampa
+Joe's grandfather; sends him on quests and never explains anything
+Quest giver (draft intro)
+Platdude (the wise man)
+An 8x8, 8-bit-style sprite; guest character
+Mentor; open question for Joe 2
+The magician
+Removed the world's colour and turned himself black and white
+Antagonist
+R-G-Bees
+Red-green-blue bees, the fourth enemy type
+The only enemy with a plot role (to be defined)
+Platdude belongs to homebrew developer Jayenkai: he is the mascot of Jayenkai / AGameAWeek.com and stars in his own series of games, including JNKPlat, NeonPlat and Platdude in Space. In JNKPlat Platdude gathers blue spheres to unlock the door to the next area, the same collect-then-exit loop Joe 2 uses. As a guest character, his appearance should keep to Jayenkai's design and be credited.
+The other enemies (Keith, Tom and the Bird) have no plot role.
+Gameplay as story
+Each level starts in greyscale and regains its colour as Joe collects the gems; collecting them all opens the exit.

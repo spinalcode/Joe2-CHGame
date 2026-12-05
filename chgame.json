@@ -1,0 +1,32 @@
+{
+  "id": "joe2",
+  "title": "JOE 2",
+  "version": "0.40",
+  "genre": "Platformer",
+  "description": "The magician Hue-Dini has drained every colour from Joe's world, leaving it a dull, lifeless grey. Armed only with his trusty top hat, Joe sets out to win it back, one crystal at a time: red, green and blue, each restoring its share of the spectrum. Spell out his name, dodge Keith, Tom and the spikes, and collect every last crystal to bring the world back to vivid life. Title music based on \"native_american_flute.wav\" by ChromeLibrarian (https://freesound.org/s/59484/), licensed under Sampling+ 1.0. In-game music based on \"regbattle\" from Free MIDI Music by Punished Felix (https://punishedfelix.itch.io/free-midi-music).",
+  "sdcard": "sdcard",
+  "cartImage": "cart.png",
+  "buttons": [
+    {
+      "control": "A",
+      "action": "Jump"
+    },
+    {
+      "control": "B",
+      "action": "Run"
+    },
+    {
+      "control": "UP",
+      "action": "Enter a door"
+    },
+    {
+      "control": "DOWN",
+      "action": "Drop through"
+    },
+    {
+      "control": "START",
+      "action": "Pause"
+    }
+  ],
+  "url": "https://talk.pokitto.com/t/wip-joe-2/2722/10"
+}
